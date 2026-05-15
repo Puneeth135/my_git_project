@@ -1,0 +1,15 @@
+# Ignore a specific file
+secret.txt
+
+# Ignore a specific folder
+logs/
+
+# Ignore all .log files
+*.log
+
+# Ignore all .env files
+*.env
+
+#Ignore a specific folder inside project
+node_modules/
+__pycache__/
