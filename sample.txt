@@ -1,3 +1,4 @@
 "Hello git" 
 "master change" 
 "unstaged change" 
+"master work" 
